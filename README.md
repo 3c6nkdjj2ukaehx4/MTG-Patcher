@@ -1,6 +1,11 @@
-## How to use it
+# MTG Launcher
 
-1. Run `MTGPatcher.exe`.
-2. Drag & drop the game's `MotocrossTheGameSteam-Win64-Shipping.exe` (or paste the path, or the `Motocross The Game` / `Win64` folder).
-3. It verifies the exact game version, creates a `.bak` backup, applies all 5 patches, and writes `steam_appid.txt` (`3188660`) next to the exe + game root.
-4. Double-click the exe (or launch via the patched exe directly. Click AGREE ×2 → main menu. Enjoy!
+1. Run `Launcher.exe`.
+2. Paste the game folder (or the exe) when it asks. It remembers it.
+3. Click **AGREE** twice. Wait for `CONNECTING...` to finish. Main menu opens.
+
+Don't use Steam's Play button or the EAC launcher. Don't edit game files.
+
+`--scan <exe-or-folder>` shows what the launcher finds (no launch).
+
+Build: run `build.bat` (needs MSVC x64). Output: `..\build\Launcher.exe`.
